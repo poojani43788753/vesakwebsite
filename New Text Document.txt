@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+    <meta charset="UTF-8">
+    <title>වෙසක් පොය</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🌕 වෙසක් පොය</h1>
+    <p>බෞද්ධයන්ට අතිශය වැදගත් පොය දිනය</p>
+</header>
+
+<nav>
+    <a href="#about">වෙසක් පොය ගැන</a>
+    <a href="#events">සිදුවීම්</a>
+    <a href="#celebration">උත්සව</a>
+    <a href="#importance">වැදගත්කම</a>
+</nav>
+
+<section id="about">
+    <h2>වෙසක් පොය යනු කුමක්ද?</h2>
+    <p>
+        වෙසක් පොය දිනය බුදු රජාණන් වහන්සේගේ
+        උපත, බුද්ධත්වයට පත්වීම සහ
+        පරිනිර්වාණය සිදු වූ දිනයයි.
+    </p>
+</section>
+
+<section id="events">
+    <h2>වෙසක් පොයට අදාළ සිදුවීම්</h2>
+    <ul>
+        <li>සිද්ධාර්ථ කුමාරයාගේ උපත</li>
+        <li>බුද්ධත්වයට පත්වීම</li>
+        <li>පරිනිර්වාණය</li>
+    </ul>
+</section>
+
+<section id="celebration">
+    <h2>ශ්‍රී ලංකාවේ වෙසක් උත්සව</h2>
+    <p>
+        වෙසක් සමයේදී පහන් දැල්වීම,
+        වෙසක් කූඩු, වෙසක් තොරණ,
+        දන්සැල් සහ සිල් ව්‍රත
+        පවත්වා ගැනීම සිදු කරයි.
+    </p>
+
+    <img src="images/lantern.jpg" alt="Vesak Lantern">
+    <img src="images/thorana.jpg" alt="Vesak Thorana">
+    <img src="images/dansala.jpg" alt="Dansala">
+</section>
+
+<section id="importance">
+    <h2>වෙසක් පොයේ වැදගත්කම</h2>
+    <p>
+        වෙසක් පොය මිනිසුන්ට
+        දානය, කරුණාව, අහිංසාව
+        සහ සාමය උගන්වන
+        වැදගත් දිනයකි.
+    </p>
+</section>
+
+<footer>
+    <p>Grade 11 ICT Project | Vesak Poya</p>
+</footer>
+
+</body>
+</html>
